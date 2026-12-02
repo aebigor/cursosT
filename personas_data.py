@@ -17,12 +17,12 @@ El número de documento se configura en la persona porque identifica al usuario.
 PERSONAS = [
     {
         "tipo_documento": "CC",
-        "numero_documento": "1121835789",
-        "nombre_completo": "JULIAN ALBERTO GUZMAN MORENO",
+        "numero_documento": "79857364",
+        "nombre_completo": "BOYANO BOYANO JOHN FREDY",
         "certificados": [
             {
-                "tipo": "primeros_auxilios",
-                "programa": "ESPACIOS CONFINADOS",
+                "tipo": "Espacios confinados",
+                "programa": "ESPACIOS CONFINADOS 40 HORAS TEORICAS",
                 "nivel": "BÁSICO",
                 "fecha_inicio": "12/07/2025",
                 "fecha_fin": "15/07/2025",
@@ -30,19 +30,19 @@ PERSONAS = [
                 "sede": "AGERIS SEDE PRINCIPAL",
             },
             {
-                "tipo": "seguridad_salud_trabajo",
-                "programa": "SEGURIDAD Y SALUD EN EL TRABAJO",
+                "tipo": "Primeros auxilios",
+                "programa": "PRIMEROS AUXILIOS 15 HORAS ",
                 "nivel": "BÁSICO",
                 "fecha_inicio": "20/07/2025",
                 "fecha_fin": "25/07/2025",
                 "organizacion": "CENTROS DE FORMACIÓN EN EMPRESA",
                 "sede": "SEDE DE FORMACIÓN PRINCIPAL",
-                "categoria": "formacion_empresa",
+                "categoria": "formacion empresa",
             },
             {
                 # Ejemplo de curso completamente nuevo: NO existe en el catálogo.
-                "tipo": "TRABAJO_EN_ALTURAS",
-                "programa": "TRABAJO EN ALTURAS",
+                "tipo": "Seguridad y salud en el trabajo",
+                "programa": "SEGURIDAD Y SALUD EN EL TRABAJO 50 HORAS ",
                 "nivel": "REENTRENAMIENTO SECTORIAL 4272",
                 "fecha_inicio": "23/04/2026",
                 "fecha_fin": "23/04/2026",
